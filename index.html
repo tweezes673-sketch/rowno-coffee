@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ecab96"><meta name="description" content="Równo. Siedem kaw specialty, od lekkiej Etiopii po deserową Brazylię. Poznaj smaki, wybierz palenie i skomponuj swój zestaw."><title>Równo. — Palarnia kawy specialty</title><link rel="icon" href="assets/znak.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="v5.css"><link rel="stylesheet" href="v6.css"><link rel="stylesheet" href="v7.css"><script defer src="checkout-demo.js"></script><script defer src="controls.js"></script><script defer src="app.js"></script><script defer src="three-loader.js"></script><script defer src="pack3d.js"></script></head><body>
+<a class="skip" href="#kawy">Do kolekcji kaw</a><main>
+<section class="hero" id="start" aria-label="Kolekcja pochodzeń"><h1 class="sr">Równo. — Palarnia kawy specialty</h1>
+<header><a class="wordmark" href="#start" aria-label="Równo. Strona główna">Równo<span>.</span></a><nav id="taste-nav" class="taste-nav" aria-label="Wybór pochodzenia kawy"></nav><button class="cartbtn" data-action="cart" aria-label="Otwórz koszyk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4.5 8.5h15l1 12h-17z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg>Koszyk <b id="cart-count">0</b></button></header>
+<div class="hero-kicker">Kawy specialty</div>
+<div class="stage" id="stage" role="region" aria-label="Podgląd wybranej kawy"><h1 id="hero-word" aria-hidden="true">Etiopia</h1>
+<img id="far-one" class="float far-one" alt=""><img id="far-two" class="float far-two" alt="">
+<img id="note-one" class="float note-one" alt=""><img id="note-two" class="float note-two" alt=""><img class="float coffee-bean" src="assets/photo-bean.webp" alt=""><img id="note-three" class="float note-three" alt=""><img id="bean-two" class="float bean-two" src="assets/photo-bean.webp" alt=""><img id="bean-three" class="float bean-three" src="assets/photo-bean.webp" alt=""><div class="prop-shadow prop-shadow-left"></div><div class="prop-shadow prop-shadow-right"></div>
+<div class="package"><div class="pack-shadow"></div><img id="hero-pack" class="hero-pack" src="assets/photo-kawa-0.webp" alt="Opakowanie Etiopia Yirgacheffe"></div></div>
+<div class="hero-controls"><span class="sr" id="number">01</span><div class="hero-details" aria-live="polite" aria-atomic="true"><div class="origin-text" id="profile">Etiopia · jasne palenie</div><h2 id="hero-name">Yirgacheffe</h2><p id="hero-notes">Bergamotka · jaśmin · biała herbata</p><p id="hero-desc" class="hero-desc">Lekki, kwiatowy napar.</p></div><div class="nextprev"><button data-action="prev" title="Poprzednia kawa" aria-label="Poprzednia kawa">←</button><button data-action="next" title="Następna kawa" aria-label="Następna kawa">→</button></div><button id="hero-buy" class="ink hero-buy" data-action="hero-buy"><span>Wybierz kawę</span><span class="cta-price" id="cta-price">69 zł / 250 g</span></button></div>
+<div class="hero-end"><nav class="smallnav" aria-label="Skróty"><a href="#kawy">Sklep</a><a href="#palarnia" data-profile-link>O palarni</a><a href="kontakt.html">Kontakt</a></nav><div class="progress" id="progress" role="group" aria-label="Wybór kawy"></div><span class="sr"><b id="hero-price">69 zł</b> za 250 g</span></div></section>
+<section class="shop-lab" id="kawy" aria-label="Sklep z kawą">
+  <div class="lab-inner">
+    <div class="lab-top">
+      <h2>Wybierz kawę</h2>
+      <button class="lab-cart" data-action="cart">Koszyk <span id="lab-count">0</span></button>
+    </div>
+    <div class="shelf-header"><h3>Kolekcja kaw</h3><div class="filters lab-filters" role="group" aria-label="Filtr palenia"><span>Palenie</span><button type="button" data-filter="Wszystkie" aria-pressed="true">Wszystkie</button><button type="button" data-filter="Jasne" aria-pressed="false">Jasne</button><button type="button" data-filter="Średnie" aria-pressed="false">Średnie</button></div><div class="shelf-controls"><button type="button" data-shelf="-1" aria-label="Przewiń kolekcję w lewo">←</button><button type="button" data-shelf="1" aria-label="Przewiń kolekcję w prawo">→</button></div></div>
+    <div id="shelf-scroll" class="shelf-scroll"><div class="sample-shelf" id="catalog" role="group" aria-label="Wybór kawy"></div></div>
+    <div class="lab-display" id="lab-display">
+      <div class="lab-copy" aria-live="polite">
+        <p id="shop-origin">Etiopia · jasne palenie</p>
+        <h3 id="shop-name">Yirgacheffe</h3>
+        <p id="shop-description">Lekki, kwiatowy napar.</p>
+        <button id="palarnia" class="lab-profile" data-action="profile">Profil kawy <span aria-hidden="true">+</span></button>
+      </div>
+      <div class="lab-object" id="lab-object" aria-hidden="true">
+        <div class="lab-plinth"><i></i></div>
+        <div class="lab-pack-holder"><img id="shop-pack" src="assets/photo-kawa-0.webp" alt=""></div>
+        <img id="shop-note-one" class="lab-ingredient ingredient-one" src="assets/photo-jasmine.webp" alt="">
+        <img id="shop-note-two" class="lab-ingredient ingredient-two" src="assets/photo-citrus.webp" alt="">
+        <img class="lab-ingredient ingredient-bean" src="assets/photo-bean.webp" alt="">
+      </div>
+      <div class="lab-taste">
+        <p>Nuty smakowe</p><p id="shop-notes">Bergamotka · jaśmin · biała herbata</p>
+        <div class="lab-facts"><span id="shop-process">Obróbka myta</span><span id="shop-method">Przelew</span></div>
+      </div>
+    </div>
+    <form class="lab-dock" id="shop-form">
+      <fieldset class="lab-weight"><legend>Waga</legend><div class="lab-radio">
+        <label><input type="radio" name="shop-weight" value="250" checked><span>250 g</span></label>
+        <label><input type="radio" name="shop-weight" value="500"><span>500 g</span></label>
+        <label><input type="radio" name="shop-weight" value="1000"><span>1 kg</span></label>
+      </div></fieldset>
+      <label>Mielenie<select id="shop-grind"><option>W ziarnach</option><option>Do przelewu</option><option>Do espresso</option><option>Do kawiarki</option></select></label>
+      <div class="lab-qty"><label for="shop-qty">Sztuki</label><span class="quantity-control"><button type="button" data-shop-step="-1" aria-label="Zmniejsz liczbę sztuk">−</button><input id="shop-qty" type="number" aria-label="Liczba sztuk" value="1" min="1" max="99" step="1" required><button type="button" data-shop-step="1" aria-label="Zwiększ liczbę sztuk">+</button></span></div>
+      <div class="lab-add"><div class="lab-line-price" id="shop-price" aria-live="polite">69 zł</div><button class="ink" type="submit">Do koszyka</button></div>
+    </form>
+    <div class="lab-foot"><span>Nuty opisują naturalny smak kawy. Cena brutto. Zdjęcie paczki 250 g; skala pokazuje wybraną wagę.</span><button type="button" data-service="delivery">Dostawa od 12 zł · gratis od 150 zł</button></div>
+  </div>
+</section>
+<section class="service-bar" aria-label="Pomoc i dostawa">
+  <div class="service-inner"><strong>Masz pytanie?</strong><nav aria-label="Informacje o zakupie"><button data-service="delivery">Dostawa i odbiór</button><button data-service="storage">Przechowywanie</button><button data-service="grind">Mielenie</button><button data-service="contact">Kontakt</button></nav></div>
+</section>
+</main><footer class="v6-footer"><div class="wrap"><a class="wordmark" href="#start">Równo.</a><span>Palarnia kawy specialty<br>Sklep demonstracyjny</span><a href="#start">Wróć na górę</a></div></footer>
+<dialog id="panel" aria-labelledby="dialog-title"><div class="modal-top"><span class="modal-brand">Równo.</span><button type="button" class="close" data-action="close" aria-label="Zamknij">×</button></div><div id="view"></div></dialog><div class="sr" id="status" role="status"></div>
+</body></html>
